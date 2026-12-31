@@ -566,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Maheksri123/LeetCode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Maheksri123/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/Maheksri123/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Maheksri123/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Maheksri123/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
